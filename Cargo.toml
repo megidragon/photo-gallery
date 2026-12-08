@@ -2,6 +2,9 @@
 name = "galeria"
 version = "0.1.0"
 edition = "2021"
+description = "Galería de fotos para Windows"
+license = "MIT"
+repository = "https://github.com/megidragon/photo-gallery"
 
 [dependencies]
 eframe = "0.29"
